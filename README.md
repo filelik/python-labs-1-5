@@ -18,3 +18,4 @@ pip install -r requirements.txt
 ```
 
 `tkinter` и `sqlite3` входят в стандартную поставку Python. Для лабораторной 1 нужен `pytest`.
+"��������� ��⪠ development ��� ������୮� ࠡ��� 5." 

@@ -1,0 +1,39 @@
+Отправка запроса: command=stats, message='Привет от клиента'
+Ответ сервера:
+{
+  "ok": true,
+  "command": "stats",
+  "result": {
+    "length": 17,
+    "words": 3,
+    "letters": 15
+  }
+}
+Отправка запроса: command=upper, message='межпроцессное взаимодействие'
+Ответ сервера:
+{
+  "ok": true,
+  "command": "upper",
+  "result": "МЕЖПРОЦЕССНОЕ ВЗАИМОДЕЙСТВИЕ"
+}
+Отправка запроса: command=reverse, message='Python'
+Ответ сервера:
+{
+  "ok": true,
+  "command": "reverse",
+  "result": "nohtyP"
+}
+
+--- Вывод сервера ---
+Сервер запущен на 127.0.0.1:5055
+Ожидание подключений...
+Клиент подключился: 127.0.0.1:60748
+Запрос клиента: {'command': 'stats', 'message': 'Привет от клиента'}
+Ответ сервера: {'ok': True, 'command': 'stats', 'result': {'length': 17, 'words': 3, 'letters': 15}}
+Клиент подключился: 127.0.0.1:60764
+Запрос клиента: {'command': 'upper', 'message': 'межпроцессное взаимодействие'}
+Ответ сервера: {'ok': True, 'command': 'upper', 'result': 'МЕЖПРОЦЕССНОЕ ВЗАИМОДЕЙСТВИЕ'}
+Клиент подключился: 127.0.0.1:55122
+Запрос клиента: {'command': 'reverse', 'message': 'Python'}
+Ответ сервера: {'ok': True, 'command': 'reverse', 'result': 'nohtyP'}
+Сервер завершил работу
